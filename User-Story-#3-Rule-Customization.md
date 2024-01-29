@@ -1,4 +1,3 @@
-### User Story #3 Rule Customization
 
 As a client, I want to define and customize specific rules within the Fraudector system to tailor the fraud detection mechanisms according to my unique needs. This allows a more precise fraud detection prevention strategy.
 
