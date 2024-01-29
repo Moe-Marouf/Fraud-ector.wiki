@@ -1,4 +1,3 @@
-### User Story #2 Real-Time Alert Notifications
 
 As a Client, I want to receive immediate real-time notifications for fraud or suspicious transactions. This feature will enable real-time monitoring, enhancing the system's responsiveness to emerging threats, and contributing to a more secure banking environment.
 
