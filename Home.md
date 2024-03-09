@@ -1,4 +1,4 @@
-Welcome to the Fraudector Wiki!
+# Welcome to the Fraudector Wiki!
 
 Our wiki is organized with dedicated pages, each representing a unique user story. Explore these pages to gain insights into the various aspects of our project.
 
