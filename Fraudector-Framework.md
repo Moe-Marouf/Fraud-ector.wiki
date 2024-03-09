@@ -1,0 +1,6 @@
+
+The team engaged in a thorough discussion to determine the most suitable framework for this complex project, given its nature which involves the use of machine learning algorithms. We initially chose the NodeJS framework, leveraging our existing familiarity. For the project implementation, we utilized an HTML and SCSS template and added a combination of CSS, JavaScript, EJS, and MongoDB. 
+
+The team utilized HTML and EJS to represent the website content, while CSS, SCSS, and JavaScript were employed for website design. JavaScript served various purposes in our project, including web page routing. MongoDB was selected as our database language due to its fast performance and ease of use.
+
+Upon consulting with machine learning experts, a strategic decision was made to integrate the machine learning component using the Django Framework, as Python aligns well with the requirements of the machine learning algorithms. This shift positions the entire project to be developed within the Django framework, facilitating cohesive development and efficient integration of machine learning functionalities.
