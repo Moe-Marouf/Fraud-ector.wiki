@@ -1,6 +1,6 @@
 # Welcome to the Fraud-ector Wiki!
 
-Welcome to the Fraud-ector Wiki! This platform serves as a comprehensive resource, offering insights into the various dimensions of our project. Our wiki is meticulously organized into dedicated pages, each focused on a distinct aspect of Fraud-ector, ensuring that readers can easily find information relevant to their interests.
+Welcome to the Fraud-ector Wiki! This platform serves as a comprehensive resource, offering insights into the various aspects of our project. Our wiki is organized into dedicated pages, each focused on a distinct aspect of Fraud-ector, ensuring that readers can easily find information relevant to their interests.
 ## Technology Insights & Why our choice matters
 
 Fraud-ector leverages cutting-edge technologies to ensure the robustness and efficiency of our fraud detection mechanisms. We have dedicated pages that delve into the technologies we use, providing insights into our choices and how they contribute to the project's success
