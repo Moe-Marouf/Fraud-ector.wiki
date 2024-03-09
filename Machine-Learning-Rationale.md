@@ -1,5 +1,5 @@
 # Justification for our choices regarding ML
- >This page provides an in-depth explanation of the key decisions made in the development of our project in relation to Machine Learning, which aims to identify fraudulent transactions using logistic regression. Our goal is to ensure transparency and share the rationale behind choosing specific technologies and methodologies. This document covers our choice of logistic regression as our predictive model, Python as our programming language, and Jupyter Notebook as our development environment.
+ >This wiki page provides an in-depth explanation of the key decisions made in the development of our project in relation to Machine Learning, which aims to identify fraudulent transactions using logistic regression. Our goal is to ensure transparency and share the rationale behind choosing specific technologies and methodologies. This document covers our choice of logistic regression as our predictive model, Python as our programming language, and Jupyter Notebook as our development environment.
 
 ## Table of Contents
 
