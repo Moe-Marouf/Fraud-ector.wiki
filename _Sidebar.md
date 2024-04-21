@@ -5,6 +5,7 @@
 - [Home](https://github.com/Moe-Marouf/Fraud-ector/wiki)
 - [Web Development Choices](https://github.com/Moe-Marouf/Fraud-ector/wiki/Web-Framework-Rationale)
 - [Machine Learning Choices](https://github.com/Moe-Marouf/Fraud-ector/wiki/Machine-Learning-Rationale)
+- [Why We Chose Flask](https://github.com/Moe-Marouf/Fraud-ector/wiki/Flask-vs.-Django:-Choosing-the-Optimal-Framework)
 
 ## User Stories
 
